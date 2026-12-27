@@ -67,6 +67,7 @@ says which kind of rule was broken.
   needing a review.
 - **Words are the same** if they differ only in case, spaces, dashes, underscores, apostrophes, or a `#` before them. In a
   text, a word counts only as a whole word, and not inside a longer one that is found too.
+  `Vocabulary.wordKey(word)` gives the key to compare words by.
 - **Suggestions** by a rule or an AI can wait for a person, who approves or rejects them. What a person said counts at
   once.
 

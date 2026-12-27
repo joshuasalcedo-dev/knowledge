@@ -39,6 +39,13 @@ class VocabularyTest {
     }
 
     @Test
+    void theSameWordHasTheSameKey() {
+        assertEquals(Vocabulary.wordKey("big dog"), Vocabulary.wordKey("#BigDog"));
+        assertEquals(Vocabulary.wordKey("big dog"), Vocabulary.wordKey("big-dog"));
+        assertNotEquals(Vocabulary.wordKey("big dog"), Vocabulary.wordKey("big cat"));
+    }
+
+    @Test
     void keepsWordsApartThatDifferInMoreThanSpaces() {
         StandardizedTag c = tag(ANIMAL, "C", ALL);
         StandardizedTag cpp = tag(ANIMAL, "C++", ALL);

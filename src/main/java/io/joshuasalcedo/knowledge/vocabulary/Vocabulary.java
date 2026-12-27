@@ -213,6 +213,17 @@ public final class Vocabulary {
     }
 
     /**
+     * Returns the key that words are looked up by. Words with the same key are the same word, such as {@code #BigDog},
+     * {@code big-dog} and {@code big dog}.
+     *
+     * @param word the word
+     * @return its key, for comparing words and not for showing it
+     */
+    public static String wordKey(String word) {
+        return Words.key(word);
+    }
+
+    /**
      * Says what a word means everywhere.
      *
      * @param word the word
